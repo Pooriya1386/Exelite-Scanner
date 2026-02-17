@@ -1,0 +1,3 @@
+# Put your VLESS/VMess/Trojan link here (one line)
+# Example:
+# vless://UUID@domain:443?encryption=none&security=tls&sni=example.com&type=ws&host=example.com&path=%2F
