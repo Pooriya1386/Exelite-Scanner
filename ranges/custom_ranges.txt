@@ -1,0 +1,5 @@
+# Put your CIDRs / ranges here
+# Example:
+# 104.16.0.0/13
+# 1.1.1.1-1.1.1.254
+# 8.8.8.8
